@@ -1,0 +1,20 @@
+﻿# Terraform files to ignore
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars
+crash.log
+*.log
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Sensitive files (never commit these)
+*.pem
+credentials
+*.key
